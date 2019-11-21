@@ -17,10 +17,9 @@ It matters because colleges usually have hundreds of majors available for studen
 #### 1.4 *How will it be addressed?*
 This project collects data from various resources and integrates them into an overall outlook, presenting an inclusive trend of the current most popular majors in bachelor’s degrees (ranking by popularity). It provides a key indicator and guideline for incoming college freshmen to choose a college major based on the major’s prospects, including employment rate of majors and annual salary of alumni graduated from specific majors, across different states and period. Ultimately, the project will offer a clear direction for incoming freshmen on which way they should go further.
 ### **2.0 Research Questions**
-1. What top ten majors are the most in-demand for the current job market across the United States.
-2. How are those top ten majors related to the average salary and employment rate
-3. From a salary standpoint, graduates from which school can expect the greatest increase in salary development?
-5. What are the most popular majors in each state?
+1. Which majors can expect the highest initial salary post-graduation?
+2. From a salary standpoint, graduates from which school can expect the greatest increase in salary development?
+3. What are the most popular majors in each state?
 ### **3.0 The Data Sets**
 1. The name of the first data set is “Salary increase by major” and contains 8 attributes as well as 59 observations. The dataset was obtained from the Wall Street Journal, it lists 59 undergraduate majors and starting median salaries, mid-career median salary, Percent change from Starting to Mid-Career Salary, and Mid-Career 10 to 90th Percentile Salary for each major. Link: [Salary Increase by Major Dataset](https://www.kaggle.com/wsj/college-salaries/version/1#degrees-that-pay-back.csv)
 2. The name of the second data set is “Bachelor's degrees conferred by postsecondary institutions, by field of study and state or jurisdiction: 2015-16” and contains 12 attributes as well as 50 observations. The dataset was obtained from the national center for education statistics, it contains ten main categories of college majors in the U.S. and how many students are in each of the ten majors for 50 states. By looking at this dataset, we can filter out the most popular category of major in each state. Link: [Bachelor's Degrees Conferred by Postsecondary Institutions Dataset](https://nces.ed.gov/programs/digest/d17/tables/dt17_319.30.asp)
