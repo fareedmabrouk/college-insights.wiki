@@ -9,9 +9,9 @@ University of Washington
 Autumn 2019
 ### **1.0 Introduction**
 #### 1.1 *Problem Situation*
-Our problem space might affect students looking to attend college, as well as the colleges who will be receiving these students. The ethical implications of our model can include a negative feedback loop of university rankings as described by O’Neil, and drive students away from colleges that don’t have the raw statistics to place it high on the rankings despite having other redeeming qualities. As a group, we understand the difficulties that came with deciding a major, and realize that there are a multitude of factors that could influence this decision. This is why we aim to simplify these factors in an understandable format that easily lets students compare these factors between colleges.
+Our problem space might affect students looking to attend college, as well as the colleges who will be receiving these students. The ethical implications of our model can include a negative feedback loop of university rankings as described by O’Neil, and drive students away from colleges that don’t have the raw statistics to place it high on the rankings despite having other redeeming qualities. As a group, we understand the difficulties that came with deciding a major, and realize that there is a multitude of factors that could influence this decision. This is why we aim to simplify these factors in an understandable format that easily lets students compare these factors between colleges.
 #### 1.2 *What is the problem?*
-Incoming freshmen into higher education are uninformed on the benefits and drawbacks of certain majors, and in order to make an informed decision on what they wish to pursue, we believe they should have the facts. This may include student completion rates, satisfaction of higher education by location, and debt/earnings post-degree. A lack of insight into the future of major competitiveness and availability is also an issue that needs to be addressed, so our group aims to students who have difficulties deciding their majors.
+Incoming freshmen into higher education are uninformed on the benefits and drawbacks of certain majors, and in order to make an informed decision on what they wish to pursue, we believe they should have the facts. This may include student completion rates, the satisfaction of higher education by location, and debt/earnings post-degree. A lack of insight into the future of major competitiveness and availability is also an issue that needs to be addressed, so our group aims to students who have difficulties deciding their majors.
 #### 1.3 *Why does it matter?*
 It matters because colleges usually have hundreds of majors available for students. It is really hard for college students and their parents to decide what they want to major in while considering future situations of the major. If a student chooses to major in a field he interests in but ignores the fact that it has a low employment rate, it is not an ideal major for him. Moreover, if the student is forced to choose a major just because the salary afterward is high, college life could be painful for the student. In sum, our project will provide the most up-to-date and helpful information for college students to search for their ideal major.
 #### 1.4 *How will it be addressed?*
@@ -30,35 +30,36 @@ Strengths and weaknesses of the datasets: The direct stakeholders for our projec
 
 
 ### **4.0 Information Visualizations**
-![Location quotient of petroleum engineers by state](https://www.bls.gov/oes/2017/may/sl172171.png)
-1. A map with our “most popular majors though states” might be a good option for us to visualize, like the graph above. In this graph, the top 3 popular major categories though states would be presented. The shade of color on the map should be based on the salaries or employment rate in different states.(Source: United States Department of Labor)
+![Average Earnings After a Bachelor's Degree](https://www.wes.org/wp-content/uploads/2014/07/blog_20140722_Salary_Table-sm.jpg)
+1. A table with several popular majors might be a good option for us to visualize, like the graph above. In this table, the work-life earnings of different majors are presented. The users are able to visualize which major may have a better salary after a Bachelor's Degree. (Source: World Education Services)
 
 ![Histogram of median annual earnings by subject](https://www.ifs.org.uk/uploads/2_98786154_uni_earnings_640_v2-nc.png)
 
-2. A histogram can help us display salaries among different majors. There would be two variables, majors and the amount of salaries. This way of visualization helps us to compare the difference of salary among majors. (Source: BBC News)
+2. A histogram can help us display salaries among different majors. There would be two variables, majors and the number of salaries. This way of visualization helps us to compare the difference in salary among majors. (Source: BBC News)
 
 ### **5.0 Technical Description of Shiny Application**
-Our data was sourced in through a CSV file, so there was no need for API calls. To construct our Shiny application, we used the shiny, readr, dplyr, and ggplot2 libraries, however this may change as we continue to add to our site. Our main file structure includes an app.R file in the root directory, a www folder that includes our images that will be hosted on the about me page, and then a data folder where we store our CSV files. The overarching question we hope to answer is that of uncertainty from incoming college freshman of how certain majors they’re considering stack up, as our data visualizations should provide the user with an objective comparison of their majors in different categories.
+Our data was sourced in through a CSV file, so there was no need for API calls. To construct our Shiny application, we used the shiny, reader, dplyr, and ggplot2 libraries, however, this may change as we continue to add to our site. Our main file structure includes an app.R file in the root directory, a www folder that includes our images that will be hosted on the about me page, and then a data folder where we store our CSV files. The overarching question we hope to answer is that of uncertainty from incoming college freshmen of how certain majors they’re considering stack up, as our data visualizations should provide the user with an objective comparison of their majors in different categories.
 
 ### **6.0 Conclusion** 
 * #### The Strengths and Weaknesses of the Project 
-Our project is designed to help college students to find their most-desired major by giving them salary information and top majors in each state from various credible datasets. Moreover, our project has included visualization part, which will make the results more understandable to the viewers. However, our project is not perfect since the project has not been fully finished at this point. For now, we have only included one visualization in our shiny application, which is not enough to show all  data viewers want to know. In addition, the layout of our shiny application will also be improved to give a nice and clear impression for the viewers.
+Our project is designed to help college students to find their most-desired major by giving them salary information and top majors in each state from various credible datasets. Moreover, our project has included the visualization part, which will make the results more understandable to the viewers. However, our project is not perfect since the project has not been fully finished at this point. For now, we have only included one visualization in our shiny application, which is not enough to show all data viewers want to know. In addition, the layout of our shiny application will also be improved to give a nice and clear impression for the viewers.
 * #### Main Lessons we have Learned
 From this project, we have learned how to integrate and interpret the datasets as well as how to build a minimum functioned shiny application using R. The project also gives us an opportunity to further work with dplyr, shiny, ggplot2, plotly and so on. Most importantly, our group members worked hard together to find valid datasets and figure out meaningful research questions that made up the solid foundation for this project.
 * #### Future work we might pursue
-For the final deliverable, we will finish our visualization parts to better answer our three questions, including box plots based on different majors selected by our users, an interactive map which would show top majors which has higher salaries, bar graphs which compare salaries in different types of school, etc. Also, we would make our interactive parts more user-friendly, by changing colors and units. For the page architecture, we may change the shape of some buttons to provide a more clear pages for our users.
+For the final deliverable, we will finish our visualization parts to better answer our three questions, including box plots based on different majors selected by our users, an interactive map which would show top majors which has higher salaries, bar graphs which compare salaries in different types of school, etc. Also, we would make our interactive parts more user-friendly, by changing colors and units. For the page architecture, we may change the shape of some buttons to provide a more clear page for our users.
 
 ### References
-Britton, Dr Jack. “The Degrees That Make You Rich... and the Ones That Don't.” BBC News, BBC, 17 Nov. 2017, https://www.bbc.com/news/education-41693230.
+Britton, Dr. Jack. “The Degrees That Make You Rich... and the Ones That Don't.” BBC News, BBC, 17 Nov. 2017, https://www.bbc.com/news/education-41693230.
 
-“Digest of Education Statistics, 2017.” National Center for Education Statistics (NCES) Home Page, a Part of the U.S. Department of Education, https://nces.ed.gov/programs/digest/d17/tables/dt17_319.30.asp.
+“Digest of Education Statistics, 2017.” National Center for Education Statistics (NCES) Home Page, a part of the U.S. Department of Education, https://nces.ed.gov/programs/digest/d17/tables/dt17_319.30.asp.
 
 Journal, The Wall Street. “Where It Pays to Attend College.” Kaggle, 29 Apr. 2017, https://www.kaggle.com/wsj/college-salaries/version/1#degrees-that-pay-back.csv.
 
 Yu, Shi, et al. “Self-Determined Motivation to Choose College Majors, Its Antecedents, and Outcomes: A Cross-Cultural Investigation.” Journal of Vocational Behavior, vol. 108, 2018, pp. 132–150.
 
-O'Neil, Cathy. Weapons of Math Destruction : How Big Data Increases Inequality and Threatens Democracy. First ed., Crown, 2016.
-“17-2171 Petroleum Engineers.” U.S. Bureau of Labor Statistics, U.S. Bureau of Labor Statistics, 30 Mar. 2018, https://www.bls.gov/oes/2017/may/oes172171.htm.
+O'Neil, Cathy. Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Democracy. First ed., Crown, 2016.
+
+“Salary Difference Between Master's and Ph.D. Degrees.” World Education Services, https://www.wes.org/advisor-blog/salary-difference-masters-phd/.
 
 ### Appendix 1: Data Dictionary
 ![](https://i.imgur.com/KfHEkV2.png)
